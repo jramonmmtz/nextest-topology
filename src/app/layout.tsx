@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Nextest Networks",
-  description: "Educational network topology canvas built with Next.js and React Flow",
+  title: "Prueba imss",
+  description: "Prueba Tecnica",
 };
 
 export default function RootLayout({
